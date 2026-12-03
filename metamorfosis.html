@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamlet | R-Read</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/miEstilo.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar bg-body-tertiary shadow-sm sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-medium" href="index.html#libros">Búsqueda específica</a>
+            <form class="d-flex" role="search" action="principalUsuario.html" method="get">
+                <div class="input-group">
+                    <input class="form-control" type="search" name="buscar" placeholder="Buscar libros..." aria-label="Buscar libros">
+                    <button class="btn btn-outline-danger" type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </form>
+            <a class="volver-catalogo" href="principalUsuario.html" aria-label="Volver al catálogo">❮</a>
+        </div>
+    </nav>
+<main class="container-fluid pagina-detalle">
+    <div class="row g-3 align-items-stretch">
+        <section class="col-12 col-md-4 col-lg-4">
+            <div class="panel-portada">
+                <h1 class="titulo-portada">Metamorfosis</h1>
+                <img src="images/la metamorfosis.jpg" class="portada-libro" alt="Portada de Metamorfosis">
+            </div>
+        </section>
+        <section class="col-12 col-md-8 col-lg-8">
+            <div class="panel-sinopsis">
+                <h2>Sinopsis</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam praesentium veritatis, unde temporibus cupiditate quidem optio soluta adipisci animi rem mollitia nesciunt atque ea error consectetur veniam corporis, harum dignissimos!</p>
+            </div>
+            <div class="panel-pasillo mt-3">
+                <strong>Pasillo y sección:</strong>
+                <span>Por definir</span>
+            </div>
+            <div class="row g-2 datos-libro">
+                <div class="col-6">
+                    <div class="dato-libro">
+                        <strong>Autor</strong>
+                        <span>Por definir</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="dato-libro">
+                        <strong>Editorial</strong>
+                        <span>Por definir</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="dato-libro">
+                        <strong>Edición</strong>
+                        <span>Por definir</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="dato-libro">
+                        <strong>Género</strong>
+                        <span>Por definir</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="dato-libro">
+                        <strong>Formato</strong>
+                        <span>Por definir</span>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="dato-libro">
+                        <strong>Idioma</strong>
+                        <span>Español</span>
+                    </div>
+                </div>
+        </section>
+    </div>
+</main>
+<footer id="contacto" class="bg-dark text-white py-4">
+<div class="container text-center">
+      <p>2026 Mirtha Rodriguez & Juan Arreguin</p>
+    <div class="d-flex justify-content-center gap-5">
+    <a href="" class="fs-4">
+      <i class="bi bi-facebook"></i>
+    </a>
+    <a href="" class="fs-4">
+      <i class="bi bi-instagram"></i>
+    </a>
+    <a href="" class="fs-4">
+      <i class="bi bi-twitter"></i>
+    </a>
+    <a href="" class="fs-4">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+    </div>
+</div>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>

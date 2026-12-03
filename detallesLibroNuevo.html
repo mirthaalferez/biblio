@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del libro | R-Read</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/miEstilo.css">
+</head>
+<body>
+    <nav class="navbar bg-body-tertiary mb-4 shadow-sm sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-medium" href="principalAdmin.html#libros">Detalles del libro</a>
+            <a href="principalAdmin.html" class="btn-regresar" aria-label="Regresar">
+                <i class="bi bi-chevron-left"></i>
+            </a>
+        </div>
+    </nav>
+
+    <div class="botones-edicion">
+        <button type="button">Editar</button>
+        <button type="button">Guardar edición</button>
+    </div>
+
+    <div class="container-fluid px-3">
+        <div class="row g-3">
+
+            <div class="col-md-4">
+                <div class="portada-libro">
+                    <h6>Libro nuevo</h6>
+                    <img src="images/logo.png" class="img-fluid" alt="Portada del libro">
+                </div>
+            </div> 
+
+            <div class="col-md-8">
+                <div class="row g-2">
+
+                    <div class="col-12">
+                        <div class="sinopsis-libro">
+                            <label for="sinopsis">Sinopsis</label>
+                            <textarea id="sinopsis" rows="5" disabled></textarea>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="campo-libro">
+                            <input type="text" id="ubicacion" value="Pasillo y sección en que se encuentra" aria-label="Ubicación" disabled>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="campo-libro">
+                            <input type="text" id="autor" value="Autor" aria-label="Autor" disabled>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="campo-libro">
+                            <input type="text" id="editorial" value="Editorial" aria-label="Editorial" disabled>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="campo-libro">
+                            <input type="text" id="edicion" value="Edición" aria-label="Edición" disabled>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="campo-libro">
+                            <input type="text" id="genero" value="Género" aria-label="Género" disabled>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="campo-libro">
+                            <input type="text" id="formato" value="Formato" aria-label="Formato" disabled>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="campo-libro">
+                            <input type="text" id="idioma" value="Idioma" aria-label="Idioma" disabled>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+<script src="js/openLibrary.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', cargarDetalle);
+    </script>
+    <script src="js/app.js"></script>
+</body>
+</html>

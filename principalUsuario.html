@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>R-Read</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/miEstilo.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar bg-body-tertiary shadow-sm sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-medium" href="#libros">Búsqueda específica</a>
+            <form class="d-flex" role="search" action="#" method="get">
+            <div class="input-group">
+                <input class="form-control" type="search" name="buscar" placeholder="Buscar libros..." aria-label="Buscar libros">
+                <button class="btn btn-outline-danger" type="submit">
+                <i class="bi bi-search"></i>
+                </button>
+                 <button type="button" class="btn btn-sm btn-danger fw-bold" onclick="cerrarSesion()">Salir</button>
+            </div>
+            </form>
+        </div>
+    </nav>
+    <!-- Contenedor principal -->
+    <div class="container-fluid catalogo-contenedor">
+        <div class="row align-items-start g-4">
+            
+<!-- Menú lateral de géneros -->
+        <nav class="col-12 col-md-2 mb-3 menu-lateral">
+            <h5 class="titulo-menu">Índice</h5>
+            <ul>
+                <li><a href="#novela">Novela</a></li>
+                <li><a href="#fantasia">Fantasía</a></li>
+                <li><a href="#ciencia-ficcion">Ciencia ficción</a></li>
+                <li><a href="#romance">Romance</a></li>
+                <li><a href="#terror">Terror</a></li>
+                <li><a href="#aventuras">Aventuras</a></li>
+            </ul>
+        </nav>
+            <!-- Catálogo de libros -->
+<main class="col-12 col-md-10" id="libros">
+    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-5 g-4">
+        <!-- Libro 1 -->
+        <div class="col" id="terror">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="laRataConT.html">
+                <img src="images/la rata con thinner.jpg" class="img-fluid mb-2" alt="La rata con thinner">
+                <h6 class="libro-titulo">La rata con thinner</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 2 -->
+        <div class="col" id="romance">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="aDosMetrosDeTi.html">
+                <img src="images/a dos metros de ti.jpg" class="img-fluid mb-2" alt="A dos metros de ti">
+                <h6 class="libro-titulo">A dos metros de ti</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 3 -->
+        <div class="col" id="aventuras">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="pinocho.html">
+                <img src="images/pinocho.jpg" class="img-fluid mb-2" alt="Pinocho">
+                <h6 class="libro-titulo">Pinocho</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 4 -->
+        <div class="col" id="novela">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="simon.html">
+                    <img src="images/simon.png" class="img-fluid mb-2" alt="Simón">
+                    <h6 class="libro-titulo">Simón</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 5 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="hamlet.html">
+                    <img src="images/hamlet.jpg" class="img-fluid mb-2" alt="Hamlet">
+                    <h6 class="libro-titulo">Hamlet</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 6 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="principito.html">
+                    <img src="images/el principito.jpg" class="img-fluid mb-2" alt="El principito">
+                    <h6 class="libro-titulo">El principito</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 7 -->
+        <div class="col" id="fantasia">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="harryPotter.html">
+                    <img src="images/harry potter.jpg" class="img-fluid mb-2" alt="Harry Potter y la piedra filosofal">
+                    <h6 class="libro-titulo">Harry Potter y la piedra filosofal</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 8 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="elLeon.html">
+                    <img src="images/el leon, la bruja.jpg" class="img-fluid mb-2" alt="El león, la bruja y el ropero">
+                    <h6 class="libro-titulo">El león, la bruja y el ropero</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 9 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="invisible.html">
+                <img src="images/invisible.jpg" class="img-fluid mb-2" alt="Invisible">
+                <h6 class="libro-titulo">Invisible</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 10 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="principito.html">
+                    <img src="images/el principito.jpg" class="img-fluid mb-2" alt="El principito">
+                    <h6 class="libro-titulo">El principito</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 11 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="metamorfosis.html">
+                    <img src="images/la metamorfosis.jpg" class="img-fluid mb-2" alt="La metamorfosis">
+                    <h6 class="libro-titulo">La metamorfosis</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 12 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="hornos.html">
+                    <img src="images/los hornos de hitler.png" class="img-fluid mb-2" alt="Los hornos de Hitler">
+                    <h6 class="libro-titulo">Los hornos de Hitler</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 13 -->
+        <div class="col" id="ciencia-ficcion">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="juegos.html">
+                    <img src="images/los juegos del hambre.jpg" class="img-fluid mb-2" alt="Los juegos del hambre">
+                    <h6 class="libro-titulo">Los juegos del hambre</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 14 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="jardin.html">
+                    <img src="images/el jardin de las mariposas.jpg" class="img-fluid mb-2" alt="El jardín de las mariposas">
+                    <h6 class="libro-titulo">El jardín de las mariposas</h6>
+                </a>
+            </div>
+        </div>
+        <!-- Libro 15 -->
+        <div class="col">
+            <div class="card-libro text-center p-3 h-100">
+                <a href="crepusculo.html">
+                    <img src="images/crepusculo.jpg" class="img-fluid mb-2" alt="Crepúsculo">
+                    <h6 class="libro-titulo">Crepúsculo</h6>
+                </a>
+            </div>
+        </div>
+    </div>
+</main>
+        </div>
+    </div>
+    <footer id="contacto" class="bg-dark text-white py-4">
+<div class="container text-center">
+      <p>2026 Mirtha Rodriguez & Juan Arreguin</p>
+    <div class="d-flex justify-content-center gap-5">
+    <a href="" class="fs-4">
+      <i class="bi bi-facebook"></i>
+    </a>
+    <a href="" class="fs-4">
+      <i class="bi bi-instagram"></i>
+    </a>
+    <a href="" class="fs-4">
+      <i class="bi bi-twitter"></i>
+    </a>
+    <a href="" class="fs-4">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+    </div>
+</div>
+    </footer>
+     <script src="js/app.js"></script>
+         <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            verificarAcceso('Usuario');
+        });
+    </script>
+</body>
+</html>
